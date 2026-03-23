@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Event</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Booking Form -->
+<div class="form-box">
+    <h2>Book Your Event</h2>
+
+    <input type="text" placeholder="Full Name" required>
+    <input type="tel" placeholder="Mobile Number" required>
+    <input type="email" placeholder="Email ID" required>
+    <input type="text" placeholder="Venue" required>
+    <input type="date" required>
+
+    <!-- Instead of submit, use link -->
+    <a href="#popup" class="btn">Submit</a>
+</div>
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+    <div class="popup-box">
+        <div class="tick">✔</div>
+        <h3>Booking Confirmed!</h3>
+        <p>Your event has been successfully booked.</p>
+
+        <!-- OK → go to contact page -->
+        <a href="contact.html" class="btn">OK</a>
+    </div>
+</div>
+
+</body>
+</html>
